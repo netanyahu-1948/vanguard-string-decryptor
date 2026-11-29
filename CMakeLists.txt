@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.16)
 
-project(vanguard-imports-resolver LANGUAGES CXX)
+project(vanguard-string-decryptor LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -10,7 +10,6 @@ find_package(LIEF CONFIG REQUIRED)
 find_package(spdlog CONFIG REQUIRED)
 find_package(PkgConfig REQUIRED)
 find_package(tl-expected CONFIG REQUIRED)
-
 
 pkg_check_modules(CAPSTONE REQUIRED IMPORTED_TARGET capstone)
 
